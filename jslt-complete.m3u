@@ -1,8 +1,9 @@
 #EXTM3U
-# 江苏联通 IPTV | 224 条不同播放地址 | 更新 2026-11-29
+# 江苏联通 IPTV | 229 条不同播放地址 | 更新 2026-12-02
 # 01-07：JSBC 主源、高清及苏州地方台；11-14：GITV 鉴权备用。
 # 4K、2K、高清、超清为来源标注，并非实测画质。Authinfo 原样保留，可能过期。
 # 来源：fgsoap/jsltiptv 原合并版；2026-11-29 移除 5 条无法播放的苏州备用源。
+# 2026-12-02 补充 5 条南京地方台 JSBC 历史候选源，尚未实播验证。
 
 #EXTINF:-1 tvg-name="CCTV1" group-title="01 央视",CCTV-1
 http://112.86.202.37:8112/JSBC_iptv/C10000037@JSBC
@@ -145,6 +146,16 @@ http://112.86.202.37:8112/JSBC_iptv/C10000229@JSBC
 http://112.86.202.37:8112/JSBC_iptv/C10000230@JSBC
 #EXTINF:-1 tvg-name="江苏教育" group-title="04 江苏地方",江苏教育
 http://112.86.202.37:8112/JSBC_iptv/C10000231@JSBC
+#EXTINF:-1 tvg-name="南京新闻综合" group-title="04 江苏地方",南京新闻综合
+http://112.86.202.37:8112/JSBC_iptv/C10000128@JSBC
+#EXTINF:-1 tvg-name="南京十八·生活" group-title="04 江苏地方",南京十八·生活
+http://112.86.202.37:8112/JSBC_iptv/C10000129@JSBC
+#EXTINF:-1 tvg-name="南京科教" group-title="04 江苏地方",南京科教
+http://112.86.202.37:8112/JSBC_iptv/C10000122@JSBC
+#EXTINF:-1 tvg-name="南京文旅记录" group-title="04 江苏地方",南京文旅记录
+http://112.86.202.37:8112/JSBC_iptv/C10000154@JSBC
+#EXTINF:-1 tvg-name="南京影视" group-title="04 江苏地方",南京影视
+http://112.86.202.37:8112/JSBC_iptv/C10000153@JSBC
 
 #EXTINF:-1 tvg-name="苏州新闻综合" group-title="05 苏州地方",苏州新闻综合
 https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
