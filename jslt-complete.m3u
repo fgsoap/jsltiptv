@@ -1,9 +1,12 @@
 #EXTM3U
-# 江苏联通 IPTV | 229 条不同播放地址 | 更新 2026-12-02
-# 01-07：JSBC 主源、高清及苏州地方台；11-14：GITV 鉴权备用。
+# 江苏联通 IPTV | 245 条不同播放地址 | 更新 2026-12-20
+# 01-07：JSBC 主源、高清及苏州地方台；11-14：GITV 鉴权备用；15：待实播核验。
 # 4K、2K、高清、超清为来源标注，并非实测画质。Authinfo 原样保留，可能过期。
 # 来源：fgsoap/jsltiptv 原合并版；2026-11-29 移除 5 条无法播放的苏州备用源。
 # 2026-12-02 补充 5 条南京地方台 JSBC 历史候选源，尚未实播验证。
+# 2026-12-20 比对 12 月公开列表，新增 16 条 JSBC 单播候选；未在江苏联通网络实播，4K/SDR/HDR 按来源标注。
+# 新增来源：sumingyd/Telecom-Shandong-IPTV-List 的 other/江苏联通单播.m3u（2026-12-08 更新），另与 wzy9024/iptv、skydeadpeng/hongguo-android-cast 比对。
+# 天津/重庆 4K 的频道编号标注存在分歧，本次暂不添加。
 
 #EXTINF:-1 tvg-name="CCTV1" group-title="01 央视",CCTV-1
 http://112.86.202.37:8112/JSBC_iptv/C10000037@JSBC
@@ -473,3 +476,37 @@ http://122.96.52.98:8006/JS_CUCC/G_CETV-2.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEg
 http://122.96.52.98:8006/JS_CUCC/G_CETV-3.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEtKB43Jj647OcHilv0oxiEALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
 #EXTINF:-1 tvg-name="CETV4" group-title="14 GITV·少儿教育",CETV-4 · GITV
 http://122.96.52.98:8006/JS_CUCC/G_CETV-4.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEiByI341AZF720jOgKAMqfALxkknW%2BHqbwwyg1PzUQok&p=GITV&area=JS_CUCC
+
+# 2026-12-20 新增候选源（待实播核验）
+#EXTINF:-1 tvg-name="CCTV4K" group-title="15 JSBC·待核验",CCTV4K-SDR
+http://112.86.202.37:8112/JSBC_iptv/C10000473@JSBC
+#EXTINF:-1 tvg-name="CCTV16" group-title="15 JSBC·待核验",CCTV16-4K-SDR
+http://112.86.202.37:8112/JSBC_iptv/C10000474@JSBC
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="15 JSBC·待核验",辽宁卫视4K-HDR
+http://112.86.202.37:8112/JSBC_iptv/C10000481@JSBC
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="15 JSBC·待核验",江西卫视4K-HDR
+http://112.86.202.37:8112/JSBC_iptv/C10000482@JSBC
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="15 JSBC·待核验",贵州卫视4K-HDR
+http://112.86.202.37:8112/JSBC_iptv/C10000484@JSBC
+#EXTINF:-1 tvg-name="江苏国际" group-title="15 JSBC·待核验",江苏国际
+http://112.86.202.37:8112/JSBC_iptv/C10000470@JSBC
+#EXTINF:-1 tvg-name="睛彩青少" group-title="15 JSBC·待核验",睛彩青少
+http://112.86.202.37:8112/JSBC_iptv/C10000428@JSBC
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="15 JSBC·待核验",睛彩篮球
+http://112.86.202.37:8112/JSBC_iptv/C10000431@JSBC
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="15 JSBC·待核验",睛彩竞技
+http://112.86.202.37:8112/JSBC_iptv/C10000433@JSBC
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="15 JSBC·待核验",睛彩广场舞
+http://112.86.202.37:8112/JSBC_iptv/C10000429@JSBC
+#EXTINF:-1 tvg-name="都市剧场" group-title="15 JSBC·待核验",都市剧场
+http://112.86.202.37:8112/JSBC_iptv/C10000424@JSBC
+#EXTINF:-1 tvg-name="财富天下" group-title="15 JSBC·待核验",财富天下
+http://112.86.202.37:8112/JSBC_iptv/C10000467@JSBC
+#EXTINF:-1 tvg-name="中国天气" group-title="15 JSBC·待核验",中国天气
+http://112.86.202.37:8112/JSBC_iptv/C10000419@JSBC
+#EXTINF:-1 tvg-name="法治天地" group-title="15 JSBC·待核验",法治天地
+http://112.86.202.37:8112/JSBC_iptv/C10000422@JSBC
+#EXTINF:-1 tvg-name="山东教育" group-title="15 JSBC·待核验",山东教育
+http://112.86.202.37:8112/JSBC_iptv/C10000434@JSBC
+#EXTINF:-1 tvg-name="中学生" group-title="15 JSBC·待核验",中学生
+http://112.86.202.37:8112/JSBC_iptv/C10000471@JSBC
